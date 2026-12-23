@@ -5,7 +5,7 @@ export function Footer() {
   const whatsappNumber = RESORT.phoneDisplay;
 
   const whatsappUrl = getWhatsAppUrl(
-    `Hello ${RESORT.name}, I would like to enquire about Swiss Tent booking at Sam Sand Dunes, Jaisalmer.`
+    `Hello ${RESORT.name}, I would like to enquire about room availability at your Farmstay.`
   );
 
   const mapQuery = RESORT.fullAddress;
@@ -26,17 +26,13 @@ export function Footer() {
         relative
         overflow-hidden
         border-t
-        border-[#241C17]/10
-        bg-[#F7F2E8]
-        text-[#241C17]
+        border-[#1E2B22]/10
+        bg-[#F5F3EC]
+        text-[#1E2B22]
       "
     >
       <div className="mx-auto w-[92%] max-w-[1380px]">
-
-        {/* =====================================================
-            MAIN FOOTER CONTENT
-            ===================================================== */}
-
+        {/* MAIN FOOTER CONTENT */}
         <div
           className="
             grid
@@ -50,13 +46,8 @@ export function Footer() {
             lg:py-20
           "
         >
-
-          {/* =================================================
-              BRAND
-              ================================================= */}
-
+          {/* BRAND */}
           <div className="md:col-span-5">
-
             <div className="mb-5">
               <BrandLogo variant="dark" />
             </div>
@@ -68,14 +59,14 @@ export function Footer() {
                 text-[13px]
                 font-light
                 leading-[1.8]
-                text-[#241C17]/65
+                text-[#1E2B22]/65
                 sm:text-[13.5px]
               "
             >
-              An authentic desert camp resort nestled in the golden dunes of Sam,
-              Jaisalmer. Featuring 18 AC Swiss Tents (10 with Mini Fridge &amp; 8
-              Classic AC Tents), camel &amp; jeep safaris, and Rajasthani folk
-              evenings under the Thar stars.
+              A peaceful Rajasthani farmstay retreat surrounded by green trees
+              and open farmland. Offering spacious Air-Conditioned rooms,
+              modern attached washrooms, a shaded umbrella veranda, and warm
+              home-style hospitality.
             </p>
 
             <span
@@ -87,20 +78,15 @@ export function Footer() {
                 font-semibold
                 uppercase
                 tracking-[0.28em]
-                text-[#C99A5B]
+                text-[#3B5943]
               "
             >
-              18 AC SWISS TENTS • DESERT SAFARI • CULTURAL NIGHTS
+              FARMSTAY • AC ROOMS • ATTACHED WASHROOMS • VERANDA
             </span>
-
           </div>
 
-          {/* =================================================
-              EXPLORE
-              ================================================= */}
-
+          {/* EXPLORE */}
           <div className="md:col-span-3">
-
             <h4
               className="
                 mb-5
@@ -109,7 +95,7 @@ export function Footer() {
                 font-semibold
                 uppercase
                 tracking-[0.28em]
-                text-[#C99A5B]
+                text-[#B88642]
               "
             >
               EXPLORE
@@ -121,73 +107,63 @@ export function Footer() {
                   space-y-2.5
                   font-serif
                   text-[16px]
-                  text-[#241C17]/80
+                  text-[#1E2B22]/80
                 "
               >
                 <li>
                   <a
-                    href="/#stay"
-                    className="transition-colors duration-300 hover:text-[#C99A5B]"
+                    href="/#about"
+                    className="transition-colors duration-300 hover:text-[#B88642]"
                   >
-                    18 AC Swiss Tents
+                    About Farmstay
                   </a>
                 </li>
-
+                <li>
+                  <a
+                    href="/#stay"
+                    className="transition-colors duration-300 hover:text-[#B88642]"
+                  >
+                    Room Categories
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/#veranda"
+                    className="transition-colors duration-300 hover:text-[#B88642]"
+                  >
+                    Veranda &amp; Courtyard
+                  </a>
+                </li>
                 <li>
                   <a
                     href="/#experiences"
-                    className="transition-colors duration-300 hover:text-[#C99A5B]"
+                    className="transition-colors duration-300 hover:text-[#B88642]"
                   >
-                    Desert Safari &amp; Folk Night
+                    Amenities &amp; Washrooms
                   </a>
                 </li>
-
-                <li>
-                  <a
-                    href="/#tours"
-                    className="transition-colors duration-300 hover:text-[#C99A5B]"
-                  >
-                    Camp Packages
-                  </a>
-                </li>
-
-                <li>
-                  <a
-                    href="/#book-on"
-                    className="transition-colors duration-300 hover:text-[#6E2E26]"
-                  >
-                    Book Online Partners
-                  </a>
-                </li>
-
                 <li>
                   <a
                     href="/#gallery"
-                    className="transition-colors duration-300 hover:text-[#6E2E26]"
+                    className="transition-colors duration-300 hover:text-[#B88642]"
                   >
-                    Gallery
+                    Photo Gallery
                   </a>
                 </li>
-
                 <li>
                   <a
                     href="#contact"
-                    className="transition-colors duration-300 hover:text-[#C99A5B]"
+                    className="transition-colors duration-300 hover:text-[#B88642]"
                   >
                     Contact
                   </a>
                 </li>
               </ul>
             </nav>
-
           </div>
 
-          {/* =================================================
-              CONTACT
-              ================================================= */}
-
+          {/* CONTACT */}
           <div className="md:col-span-4">
-
             <h4
               className="
                 mb-5
@@ -196,18 +172,15 @@ export function Footer() {
                 font-semibold
                 uppercase
                 tracking-[0.28em]
-                text-[#C99A5B]
+                text-[#B88642]
               "
             >
               CONTACT
             </h4>
 
             <div className="space-y-4">
-
               {/* Phone */}
-
               <div>
-
                 <span
                   className="
                     mb-1
@@ -217,10 +190,10 @@ export function Footer() {
                     font-medium
                     uppercase
                     tracking-[0.2em]
-                    text-[#241C17]/45
+                    text-[#1E2B22]/45
                   "
                 >
-                  DIRECT LINE & WHATSAPP
+                  DIRECT LINE &amp; WHATSAPP
                 </span>
 
                 <a
@@ -231,21 +204,18 @@ export function Footer() {
                     font-sans
                     text-[14px]
                     font-medium
-                    text-[#241C17]
+                    text-[#1E2B22]
                     transition-colors
                     duration-300
-                    hover:text-[#C99A5B]
+                    hover:text-[#B88642]
                   "
                 >
                   {whatsappNumber}
                 </a>
-
               </div>
 
               {/* Email */}
-
               <div>
-
                 <span
                   className="
                     mb-1
@@ -255,7 +225,7 @@ export function Footer() {
                     font-medium
                     uppercase
                     tracking-[0.2em]
-                    text-[#241C17]/45
+                    text-[#1E2B22]/45
                   "
                 >
                   EMAIL ENQUIRY
@@ -266,21 +236,18 @@ export function Footer() {
                   className="
                     font-sans
                     text-[13px]
-                    text-[#241C17]/75
+                    text-[#1E2B22]/75
                     transition-colors
                     duration-300
-                    hover:text-[#C99A5B]
+                    hover:text-[#B88642]
                   "
                 >
                   {RESORT.email}
                 </a>
-
               </div>
 
               {/* Location */}
-
               <div>
-
                 <span
                   className="
                     mb-1
@@ -290,10 +257,10 @@ export function Footer() {
                     font-medium
                     uppercase
                     tracking-[0.2em]
-                    text-[#241C17]/45
+                    text-[#1E2B22]/45
                   "
                 >
-                  LOCATION
+                  PROPERTY TYPE &amp; LOCATION
                 </span>
 
                 <p
@@ -303,28 +270,18 @@ export function Footer() {
                     text-[13px]
                     font-light
                     leading-[1.65]
-                    text-[#241C17]/70
+                    text-[#1E2B22]/70
                   "
                 >
-                  {RESORT.fullAddress}
+                  {RESORT.businessType} • {RESORT.location}
                 </p>
-
               </div>
-
             </div>
-
           </div>
-
         </div>
 
-        {/* =====================================================
-            MAP SECTION
-            ===================================================== */}
-
-        <div className="border-t border-[#241C17]/10 pt-8 sm:pt-10">
-
-          {/* Map heading */}
-
+        {/* MAP SECTION */}
+        <div className="border-t border-[#1E2B22]/10 pt-8 sm:pt-10">
           <div
             className="
               mb-5
@@ -336,9 +293,7 @@ export function Footer() {
               sm:justify-between
             "
           >
-
             <div>
-
               <span
                 className="
                   mb-2
@@ -348,7 +303,7 @@ export function Footer() {
                   font-semibold
                   uppercase
                   tracking-[0.3em]
-                  text-[#C99A5B]
+                  text-[#B88642]
                 "
               >
                 FIND US
@@ -360,13 +315,12 @@ export function Footer() {
                   text-[28px]
                   font-normal
                   leading-none
-                  text-[#241C17]
+                  text-[#1E2B22]
                   sm:text-[32px]
                 "
               >
-                Find {RESORT.name} at Sam Sand Dunes
+                Find {RESORT.name} Farmstay
               </h3>
-
             </div>
 
             <a
@@ -380,21 +334,20 @@ export function Footer() {
                 items-center
                 gap-2
                 border-b
-                border-[#C99A5B]
+                border-[#B88642]
                 pb-1.5
                 font-sans
                 text-[9px]
                 font-semibold
                 uppercase
                 tracking-[0.22em]
-                text-[#241C17]
+                text-[#1E2B22]
                 transition-colors
                 duration-300
-                hover:text-[#C99A5B]
+                hover:text-[#B88642]
               "
             >
               GET DIRECTIONS
-
               <span
                 className="
                   text-[13px]
@@ -407,12 +360,7 @@ export function Footer() {
                 ↗
               </span>
             </a>
-
           </div>
-
-          {/* =================================================
-              GOOGLE MAP
-              ================================================= */}
 
           <div
             className="
@@ -422,14 +370,13 @@ export function Footer() {
               overflow-hidden
               rounded-[8px]
               border
-              border-[#241C17]/10
-              bg-[#E8D3AE]
-              shadow-[0_12px_35px_rgba(36,29,23,0.08)]
+              border-[#1E2B22]/10
+              bg-[#E4D7BE]
+              shadow-[0_12px_35px_rgba(30,43,34,0.08)]
               sm:h-[330px]
               md:h-[370px]
             "
           >
-
             <iframe
               title={`${RESORT.name} Location Map`}
               src={mapEmbedUrl}
@@ -437,14 +384,12 @@ export function Footer() {
               height="100%"
               style={{
                 border: 0,
-                filter: 'sepia(12%) saturate(78%) contrast(94%)',
+                filter: 'sepia(10%) saturate(80%) contrast(94%)',
               }}
               loading="lazy"
               allowFullScreen
               referrerPolicy="no-referrer-when-downgrade"
             />
-
-            {/* Small map label */}
 
             <div
               className="
@@ -452,16 +397,15 @@ export function Footer() {
                 absolute
                 left-4
                 top-4
-                bg-[#F7F2E8]/95
+                bg-[#F5F3EC]/95
                 px-4
                 py-2.5
-                shadow-[0_5px_18px_rgba(36,29,23,0.12)]
+                shadow-[0_5px_18px_rgba(30,43,34,0.12)]
                 backdrop-blur-sm
                 sm:left-5
                 sm:top-5
               "
             >
-
               <span
                 className="
                   block
@@ -470,7 +414,7 @@ export function Footer() {
                   font-semibold
                   uppercase
                   tracking-[0.22em]
-                  text-[#C99A5B]
+                  text-[#3B5943]
                 "
               >
                 {RESORT.name.toUpperCase()}
@@ -482,22 +426,16 @@ export function Footer() {
                   block
                   font-serif
                   text-[13px]
-                  text-[#241C17]
+                  text-[#1E2B22]
                 "
               >
-                Sam Sand Dunes, Jaisalmer
+                {RESORT.businessType} • {RESORT.location}
               </span>
-
             </div>
-
           </div>
-
         </div>
 
-        {/* =====================================================
-            BOTTOM FOOTER
-            ===================================================== */}
-
+        {/* BOTTOM FOOTER */}
         <div
           className="
             mt-8
@@ -507,20 +445,19 @@ export function Footer() {
             justify-between
             gap-3
             border-t
-            border-[#241C17]/10
+            border-[#1E2B22]/10
             py-6
             text-center
             sm:flex-row
             sm:text-left
           "
         >
-
           <p
             className="
               font-sans
               text-[10px]
               tracking-wide
-              text-[#241C17]/55
+              text-[#1E2B22]/55
             "
           >
             © {new Date().getFullYear()} {RESORT.name}. All Rights Reserved. • Designed &amp; Developed by{' '}
@@ -528,7 +465,7 @@ export function Footer() {
               href="https://truqod.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#C99A5B] font-medium hover:underline underline-offset-2 transition-colors"
+              className="text-[#B88642] font-medium hover:underline underline-offset-2 transition-colors"
             >
               Truqod
             </a>
@@ -541,14 +478,12 @@ export function Footer() {
               font-medium
               uppercase
               tracking-[0.25em]
-              text-[#C99A5B]
+              text-[#3B5943]
             "
           >
-            SAM SAND DUNES • JAISALMER • RAJASTHAN
+            JYOTIRMAN RETREAT • FARMSTAY • {RESORT.location.toUpperCase()}
           </p>
-
         </div>
-
       </div>
     </footer>
   );

@@ -1,43 +1,15 @@
 import { useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 
-const newGalleryModules = import.meta.glob<string>(
-  '../../assets/gallery (*).jpeg',
+const farmstayModules = import.meta.glob<string>(
+  '../../assets/jyoti-farmstay/*.jpeg',
   { eager: true, import: 'default' }
 );
-const galleryImageModules = import.meta.glob<string>(
-  '../../assets/gallery/*.webp',
-  { eager: true, import: 'default' }
-);
-const galleryImages = [
-  ...Object.values(newGalleryModules),
-  ...Object.values(galleryImageModules),
-];
-
-const galleryCaptions = [
-  'Luxury Sam Desert Camp & Evening Ambience',
-  'Desert Safari Camel Rides Across Golden Sand Dunes',
-  'Traditional Rajasthani Cultural Folk Dance Evening',
-  'Heritage Haveli Courtyard & Jaisalmer Architecture',
-  '4x4 Thar Adventure Dune Bashing across Sam Dunes',
-  'Romantic Sunset Dune Dining & Campfire Experience',
-  'Royal Swiss Desert Tents & Heritage Stays',
-  'Jaisalmer Golden Sonar Qila Scenic Views',
-  'Desert Wildlife & Natural Thar Landscapes',
-  'Historic Kuldhara Heritage Village Walkways',
-  'Vibrant Local Handicrafts & Heritage Culture',
-  'Stargazing & Desert Night Camping',
-  'Traditional Hospitality & Authentic Rajasthani Cuisine',
-  'Scenic Desert Sunset & Golden Hour Photography',
-  'Private Chauffeur Fleet & Luxury Desert Transfers',
-  'Golden City Sightseeing & Architectural Marvels',
-  'Authentic Sam Dunes Experience & Memories',
-  'Velvet Sand Resort Signature Desert Moments',
-];
+const galleryImages = Object.values(farmstayModules);
 
 const galleryItems = galleryImages.map((img, i) => ({
   image: img,
-  alt: galleryCaptions[i] || `Velvet Sand Resort Sam Sand Dunes Gallery Image ${i + 1}`,
+  alt: `Jyotirman Retreat Farmstay Photo ${i + 1}`,
 }));
 
 export function Gallery() {
@@ -65,7 +37,7 @@ export function Gallery() {
   return (
     <section
       id="gallery"
-      className="relative overflow-hidden bg-[#FDFBF7] py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-[#FAF8F3] py-16 sm:py-20 lg:py-24"
     >
       {/* =====================================================
           SUBTLE BACKGROUND PATTERN
@@ -90,7 +62,7 @@ export function Gallery() {
                 cy="75"
                 r="28"
                 fill="none"
-                stroke="#C99A5B"
+                stroke="#B88642"
                 strokeWidth="1"
               />
 
@@ -99,35 +71,35 @@ export function Gallery() {
                 cy="75"
                 r="9"
                 fill="none"
-                stroke="#C99A5B"
+                stroke="#B88642"
                 strokeWidth="1"
               />
 
               <path
                 d="M75 47 C58 30 39 30 28 39 C39 50 55 55 75 47Z"
                 fill="none"
-                stroke="#C99A5B"
+                stroke="#B88642"
                 strokeWidth="1"
               />
 
               <path
                 d="M103 75 C120 58 120 39 111 28 C100 39 95 55 103 75Z"
                 fill="none"
-                stroke="#C99A5B"
+                stroke="#B88642"
                 strokeWidth="1"
               />
 
               <path
                 d="M75 103 C92 120 111 120 122 111 C111 100 95 95 75 103Z"
                 fill="none"
-                stroke="#C99A5B"
+                stroke="#B88642"
                 strokeWidth="1"
               />
 
               <path
                 d="M47 75 C30 92 30 111 39 122 C50 111 55 95 47 75Z"
                 fill="none"
-                stroke="#C99A5B"
+                stroke="#B88642"
                 strokeWidth="1"
               />
             </pattern>
@@ -149,11 +121,11 @@ export function Gallery() {
 
         <div className="mb-9 text-center sm:mb-11">
 
-          <span className="mb-2.5 block font-sans text-[9px] font-semibold uppercase tracking-[0.3em] text-[#C99A5B] sm:text-[10px]">
-            VELVET SAND RESORT
+          <span className="mb-2.5 block font-sans text-[9px] font-semibold uppercase tracking-[0.3em] text-[#B88642] sm:text-[10px]">
+            JYOTIRMAN RETREAT • FARMSTAY
           </span>
 
-          <h2 className="font-serif text-[36px] font-normal leading-none text-[#241C17] sm:text-[43px] md:text-[48px]">
+          <h2 className="font-serif text-[36px] font-normal leading-none text-[#1E2B22] sm:text-[43px] md:text-[48px]">
             Gallery
           </h2>
 
@@ -185,7 +157,7 @@ export function Gallery() {
               w-[13%]
               overflow-hidden
               rounded-[8px]
-              bg-[#E8D3AE]
+              bg-[#E4D7BE]
               shadow-sm
               transition-all
               duration-500
@@ -223,7 +195,7 @@ export function Gallery() {
                 justify-center
                 rounded-full
                 bg-white/80
-                text-[#241C17]
+                text-[#1E2B22]
                 shadow-sm
                 backdrop-blur-sm
                 transition-all
@@ -261,7 +233,7 @@ export function Gallery() {
               border
               border-white/60
               bg-white/80
-              text-[#241C17]
+              text-[#1E2B22]
               shadow-md
               backdrop-blur-sm
               md:hidden
@@ -286,7 +258,7 @@ export function Gallery() {
               w-full
               overflow-hidden
               rounded-[10px]
-              bg-[#E8D3AE]
+              bg-[#E4D7BE]
               shadow-[0_18px_55px_rgba(36,29,23,0.13)]
               md:w-[70%]
               lg:w-[68%]
@@ -323,7 +295,7 @@ export function Gallery() {
               w-[13%]
               overflow-hidden
               rounded-[8px]
-              bg-[#E8D3AE]
+              bg-[#E4D7BE]
               shadow-sm
               transition-all
               duration-500
@@ -361,7 +333,7 @@ export function Gallery() {
                 bg-white/80
                 items-center
                 justify-center
-                text-[#241C17]
+                text-[#1E2B22]
                 shadow-sm
                 backdrop-blur-sm
                 transition-all
@@ -399,7 +371,7 @@ export function Gallery() {
               border
               border-white/60
               bg-white/80
-              text-[#241C17]
+              text-[#1E2B22]
               shadow-md
               backdrop-blur-sm
               md:hidden
@@ -433,8 +405,8 @@ export function Gallery() {
                 duration-300
                 ${
                   activeIndex === index
-                    ? 'w-5 bg-[#C99A5B]'
-                    : 'w-2 bg-[#241C17]/20'
+                    ? 'w-5 bg-[#B88642]'
+                    : 'w-2 bg-[#1E2B22]/20'
                 }
               `}
             />
@@ -455,7 +427,7 @@ export function Gallery() {
               items-center
               justify-center
               border
-              border-[#C99A5B]
+              border-[#B88642]
               px-7
               py-2.5
               font-sans
@@ -466,7 +438,7 @@ export function Gallery() {
               text-[#A87532]
               transition-all
               duration-300
-              hover:bg-[#C99A5B]
+              hover:bg-[#B88642]
               hover:text-white
               sm:px-8
               sm:py-3

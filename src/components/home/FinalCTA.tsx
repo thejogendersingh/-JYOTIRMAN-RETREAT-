@@ -1,37 +1,37 @@
 import {
-  Tent,
-  Compass,
-  Flame,
+  BedDouble,
+  Bath,
+  Trees,
   ArrowUpRight,
 } from 'lucide-react';
 
-import desertCampImg from '../../assets/places/hero-camp-night-desktop.webp';
+import farmSunsetImg from '../../assets/jyoti-farmstay/WhatsApp Image 2026-12-22 at 9.16.35 PM (1).jpeg';
 import { RESORT, getWhatsAppUrl } from '../../config/resort';
 
 const services = [
   {
-    icon: Tent,
-    title: '18 AC Swiss Tents',
-    description: '10 with Mini Fridge & 8 Classic AC',
+    icon: BedDouble,
+    title: '4 AC Room Styles',
+    description: 'Checkered, Wooden & Tapestry Suites',
     href: '#stay',
   },
   {
-    icon: Compass,
-    title: 'Desert Safari',
-    description: 'Camel & Jeep dune bashing',
+    icon: Bath,
+    title: 'Modern Washrooms',
+    description: 'Attached marble & wood-tile baths',
     href: '#experiences',
   },
   {
-    icon: Flame,
-    title: 'Cultural Evening',
-    description: 'Folk dance, bonfire & dinner',
-    href: '#entertainment',
+    icon: Trees,
+    title: 'Veranda & Farm',
+    description: 'Shaded porch & green surroundings',
+    href: '#veranda',
   },
 ];
 
 export function FinalCTA() {
   const whatsappLink = getWhatsAppUrl(
-    `Hello ${RESORT.name}, I would like to book an AC Swiss Tent & Desert Camp Package at Sam Sand Dunes, Jaisalmer.`
+    `Hello ${RESORT.name}, I would like to book a room at your Farmstay.`
   );
 
   return (
@@ -43,16 +43,13 @@ export function FinalCTA() {
         items-center
         justify-center
         overflow-hidden
-        bg-[#241C17]
+        bg-[#1E2B22]
         py-14
         sm:py-16
         lg:py-20
       "
     >
-      {/* =====================================================
-          BACKGROUND IMAGE
-          ===================================================== */}
-
+      {/* Background Image */}
       <div
         className="
           absolute
@@ -62,12 +59,12 @@ export function FinalCTA() {
           scale-[1.02]
         "
         style={{
-          backgroundImage: `url("${desertCampImg}")`,
+          backgroundImage: `url("${farmSunsetImg}")`,
         }}
       />
 
-      {/* Warm sandstone overlay */}
-      <div className="absolute inset-0 bg-[#241C17]/65" />
+      {/* Warm overlay */}
+      <div className="absolute inset-0 bg-[#1E2B22]/70" />
 
       {/* Soft center light */}
       <div
@@ -81,7 +78,7 @@ export function FinalCTA() {
           -translate-x-1/2
           -translate-y-1/2
           rounded-full
-          bg-[#C99A5B]/10
+          bg-[#B88642]/10
           blur-[100px]
         "
       />
@@ -93,16 +90,13 @@ export function FinalCTA() {
           absolute
           inset-0
           bg-gradient-to-r
-          from-[#241C17]/75
+          from-[#1E2B22]/80
           via-transparent
-          to-[#241C17]/75
+          to-[#1E2B22]/80
         "
       />
 
-      {/* =====================================================
-          CONTENT
-          ===================================================== */}
-
+      {/* Content */}
       <div
         className="
           relative
@@ -113,9 +107,6 @@ export function FinalCTA() {
           text-center
         "
       >
-
-        {/* Eyebrow */}
-
         <span
           className="
             mb-2.5
@@ -125,14 +116,12 @@ export function FinalCTA() {
             font-semibold
             uppercase
             tracking-[0.32em]
-            text-[#E8D3AE]
+            text-[#E4D7BE]
             sm:text-[10px]
           "
         >
-          PLAN YOUR JAISALMER JOURNEY
+          PLAN YOUR FARMSTAY GETAWAY
         </span>
-
-        {/* Heading */}
 
         <h2
           className="
@@ -147,7 +136,7 @@ export function FinalCTA() {
             md:text-[44px]
           "
         >
-          Stay. Explore. Travel.
+          Stay. Relax. Reconnect.
         </h2>
 
         <p
@@ -163,14 +152,11 @@ export function FinalCTA() {
             sm:text-[13px]
           "
         >
-          Everything you need for an unforgettable Sam Sand Dunes desert camp
-          experience, brought together by Velvet Sand Resort.
+          Everything you need for a peaceful countryside farmstay experience,
+          brought together by Jyotirman Retreat.
         </p>
 
-        {/* =====================================================
-            THREE SERVICES
-            ===================================================== */}
-
+        {/* Three Services */}
         <div
           className="
             mx-auto
@@ -184,7 +170,6 @@ export function FinalCTA() {
             sm:grid-cols-3
           "
         >
-
           {services.map((service, index) => {
             const Icon = service.icon;
 
@@ -213,11 +198,7 @@ export function FinalCTA() {
                   }
                 `}
               >
-
                 <div className="flex items-center gap-3.5">
-
-                  {/* Minimal icon */}
-
                   <div
                     className="
                       flex
@@ -227,23 +208,19 @@ export function FinalCTA() {
                       items-center
                       justify-center
                       border
-                      border-[#C99A5B]/60
-                      text-[#E8D3AE]
+                      border-[#B88642]/60
+                      text-[#E4D7BE]
                       transition-all
                       duration-300
-                      group-hover:border-[#E8D3AE]
-                      group-hover:bg-[#C99A5B]
-                      group-hover:text-[#241C17]
+                      group-hover:border-[#E4D7BE]
+                      group-hover:bg-[#B88642]
+                      group-hover:text-[#1E2B22]
                     "
                   >
-                    <Icon
-                      size={15}
-                      strokeWidth={1.3}
-                    />
+                    <Icon size={15} strokeWidth={1.3} />
                   </div>
 
                   <div>
-
                     <h3
                       className="
                         font-serif
@@ -269,9 +246,7 @@ export function FinalCTA() {
                     >
                       {service.description}
                     </p>
-
                   </div>
-
                 </div>
 
                 <ArrowUpRight
@@ -284,22 +259,16 @@ export function FinalCTA() {
                     duration-300
                     group-hover:-translate-y-0.5
                     group-hover:translate-x-0.5
-                    group-hover:text-[#E8D3AE]
+                    group-hover:text-[#E4D7BE]
                   "
                 />
-
               </a>
             );
           })}
-
         </div>
 
-        {/* =====================================================
-            MAIN CTA
-            ===================================================== */}
-
+        {/* Main CTA */}
         <div className="mt-7 flex justify-center sm:mt-8">
-
           <a
             href={whatsappLink}
             target="_blank"
@@ -308,7 +277,7 @@ export function FinalCTA() {
               inline-flex
               items-center
               justify-center
-              bg-[#C99A5B]
+              bg-[#B88642]
               px-7
               py-3
               font-sans
@@ -316,22 +285,20 @@ export function FinalCTA() {
               font-semibold
               uppercase
               tracking-[0.22em]
-              text-[#241C17]
+              text-white
               shadow-[0_8px_25px_rgba(0,0,0,0.18)]
               transition-all
               duration-300
-              hover:bg-[#E0B477]
+              hover:bg-[#3B5943]
               hover:shadow-[0_10px_30px_rgba(0,0,0,0.25)]
               sm:px-8
               sm:py-3.5
               sm:text-[10px]
             "
           >
-            PLAN YOUR JAISALMER TRIP
+            BOOK YOUR FARMSTAY
           </a>
-
         </div>
-
       </div>
     </section>
   );

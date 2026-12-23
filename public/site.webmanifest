@@ -1,6 +1,6 @@
 {
-  "name": "Velvet Sand Resort Jaisalmer",
-  "short_name": "Velvet Sand",
+  "name": "Jyotirman Retreat Farmstay",
+  "short_name": "Jyotirman",
   "icons": [
     {
       "src": "/favicon-16x16.png",
@@ -23,8 +23,8 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#C99A5B",
-  "background_color": "#C99A5B",
+  "theme_color": "#1E2B22",
+  "background_color": "#1E2B22",
   "display": "standalone",
   "start_url": "/"
 }

@@ -1,137 +1,165 @@
 import {
   BedDouble,
   Wind,
-  Snowflake,
-  Droplets,
   Coffee,
+  Droplets,
+  Armchair,
   CheckCircle2,
   ArrowUpRight,
-  Tent,
-  Wifi,
+  Sparkles,
+  Sun,
 } from 'lucide-react';
-import luxuryTentImg from '../../assets/room.jpeg';
-import campStayImg from '../../assets/room2.jpeg';
+import roomCheckeredImg from '../../assets/jyoti-farmstay/WhatsApp Image 2026-12-22 at 9.16.32 PM (1).jpeg';
+import roomWoodenImg from '../../assets/jyoti-farmstay/WhatsApp Image 2026-12-22 at 9.16.33 PM (1).jpeg';
+import roomElephantImg from '../../assets/jyoti-farmstay/WhatsApp Image 2026-12-22 at 9.16.35 PM (2).jpeg';
+import roomPatchworkImg from '../../assets/jyoti-farmstay/WhatsApp Image 2026-12-22 at 9.16.37 PM.jpeg';
 import { RESORT, getWhatsAppUrl } from '../../config/resort';
 
-const tentCategories = [
+const roomCategories = [
   {
-    id: 'luxury-mini-fridge',
-    badge: '10 Tents Available',
-    pill: 'AC + Mini Fridge',
-    title: 'Luxury AC Swiss Tent (With Mini Fridge)',
-    image: luxuryTentImg,
+    id: 'deluxe-checkered',
+    badge: 'AC + Tea Kettle',
+    pill: 'Garden View Window',
+    title: 'Deluxe AC Room — Checkered Suite',
+    image: roomCheckeredImg,
     description:
-      'Spacious Swiss tent at Sam Sand Dunes featuring Air Conditioning, a personal in-tent Mini Fridge, king-size bedding, attached modern washroom, and private sit-out.',
+      'Bright, spacious room with classic black-and-white checkered flooring, split AC, twin lounge chairs with coffee table, electric tea kettle, and attached modern washroom.',
     amenities: [
-      { icon: Wind, label: 'Air Conditioning (AC)' },
-      { icon: Snowflake, label: 'In-Tent Mini Fridge' },
-      { icon: BedDouble, label: 'King Size Double Bed' },
-      { icon: Droplets, label: 'Hot & Cold Water Bath' },
-      { icon: Coffee, label: 'Private Sit-Out & Tea' },
-      { icon: Wifi, label: 'Camp Wi-Fi & Service' },
+      { icon: Wind, label: 'Split AC & Ceiling Fan' },
+      { icon: Coffee, label: 'Electric Tea Kettle' },
+      { icon: Armchair, label: '2 Lounge Chairs & Table' },
+      { icon: Droplets, label: 'Modern Attached Bath' },
     ],
   },
   {
-    id: 'classic-ac',
-    badge: '8 Tents Available',
-    pill: 'Standard AC • No Fridge',
-    title: 'Classic AC Swiss Tent',
-    image: campStayImg,
+    id: 'heritage-wooden',
+    badge: 'Wooden Flooring',
+    pill: 'Camel Art Theme',
+    title: 'Heritage Wooden-Floor AC Room',
+    image: roomWoodenImg,
     description:
-      'Authentic Rajasthani Swiss tent equipped with Air Conditioning, comfortable double bedding, attached clean washroom with hot & cold water, and traditional decor (without Mini Fridge).',
+      'Warm wood-finish flooring paired with traditional Rajasthani camel artwork, dual ceiling fans, split AC, cozy bedside lighting, and a comfortable seating corner.',
     amenities: [
-      { icon: Wind, label: 'Air Conditioning (AC)' },
-      { icon: Tent, label: 'No Mini Fridge' },
-      { icon: BedDouble, label: 'Comfortable Double Bed' },
+      { icon: Wind, label: 'Split AC & Dual Fans' },
+      { icon: BedDouble, label: 'King Size Double Bed' },
+      { icon: Armchair, label: 'Seating Area & Table' },
       { icon: Droplets, label: 'Hot & Cold Water Bath' },
-      { icon: Coffee, label: 'Evening Snacks & Tea' },
-      { icon: Wifi, label: '24/7 Camp Caretaker' },
+    ],
+  },
+  {
+    id: 'elephant-tapestry',
+    badge: 'Private Sit-Out',
+    pill: 'Wooden Ceiling',
+    title: 'Royal Elephant Tapestry Suite',
+    image: roomElephantImg,
+    description:
+      'Featuring rich wooden ceiling panels, handcrafted elephant wall tapestry, warm ambient bedside lamp, and direct access to a private green-turf sit-out porch.',
+    amenities: [
+      { icon: Sun, label: 'Private Turf Sit-Out' },
+      { icon: Sparkles, label: 'Wooden Ceiling & Decor' },
+      { icon: BedDouble, label: 'Plush Double Bedding' },
+      { icon: Droplets, label: 'Attached Marble Bath' },
+    ],
+  },
+  {
+    id: 'courtyard-patchwork',
+    badge: 'Rajasthani Art',
+    pill: 'Air-Conditioned',
+    title: 'Rajasthani Courtyard AC Room',
+    image: roomPatchworkImg,
+    description:
+      'Colorful Rajasthani patchwork wall hanging, checkered flooring, split AC with dual ceiling fans, bright cross-ventilated window, and spotless attached washroom.',
+    amenities: [
+      { icon: Wind, label: 'AC & Dual Ceiling Fans' },
+      { icon: BedDouble, label: 'Double Bed & Linens' },
+      { icon: Armchair, label: 'Window Seating Corner' },
+      { icon: Droplets, label: '24/7 Hot & Cold Water' },
     ],
   },
 ];
 
 const stayInclusions = [
-  'Traditional Tikka & Aarti Welcome',
-  'Evening Tea, Coffee & Veg Snacks',
-  'Live Kalbeliya Folk Dance & Bonfire',
-  'Authentic Rajasthani Buffet Dinner & Breakfast',
+  'Split Air Conditioning in Rooms',
+  'Spotless Modern Attached Washrooms',
+  'Shaded Umbrella Veranda Access',
+  'Peaceful Open Farm Surroundings',
 ];
 
 export function RoomsSection() {
   return (
     <section
       id="stay"
-      className="relative overflow-hidden bg-[#F7F2E8] py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-[#F5F3EC] py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto w-[92%] max-w-[1380px]">
         {/* Section Header */}
         <div className="mb-10 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <span className="mb-2.5 block font-sans text-[10px] font-semibold uppercase tracking-[0.28em] text-[#C99A5B]">
-              VELVET SAND RESORT • 18 SWISS TENTS
+            <span className="mb-2.5 block font-sans text-[10px] font-semibold uppercase tracking-[0.28em] text-[#B88642]">
+              JYOTIRMAN RETREAT • ROOM CATEGORIES
             </span>
-            <h2 className="font-serif text-[34px] sm:text-[42px] md:text-[48px] font-normal leading-[1.1] text-[#241C17]">
-              Our 18 AC Swiss Tents
+            <h2 className="font-serif text-[34px] sm:text-[42px] md:text-[48px] font-normal leading-[1.1] text-[#1E2B22]">
+              Distinct Farmstay Rooms &amp; Suites
             </h2>
             <p className="mt-2.5 font-sans text-[13.5px] font-light leading-[1.75] text-[#666]">
-              All 18 Swiss Tents at Sam Sand Dunes come with Air Conditioning — 10 luxury tents include a personal Mini Fridge, and 8 are Classic AC Swiss Tents.
+              Each room at Jyotirman Retreat has its own unique interior character — from checkered suites and wooden-floor rooms to traditional Rajasthani tapestry suites, all with modern attached washrooms.
             </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
-            <span className="rounded-full border border-[#C99A5B]/35 bg-white px-4 py-1.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-[#241C17]">
-              18 Total AC Tents
+            <span className="rounded-full border border-[#B88642]/35 bg-white px-4 py-1.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-[#1E2B22]">
+              4 Room Styles
             </span>
-            <span className="rounded-full border border-[#C99A5B]/35 bg-white px-4 py-1.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-[#A95F3D]">
-              10 With Mini Fridge
+            <span className="rounded-full border border-[#B88642]/35 bg-white px-4 py-1.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-[#3B5943]">
+              All AC Comfort
             </span>
-            <span className="rounded-full border border-[#241C17]/15 bg-white px-4 py-1.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-[#666]">
-              8 Classic AC
+            <span className="rounded-full border border-[#1E2B22]/15 bg-white px-4 py-1.5 font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-[#666]">
+              Attached Washrooms
             </span>
           </div>
         </div>
 
-        {/* Side-by-Side 2-Card Visual Showcase */}
+        {/* 2x2 Grid for All 4 Room Types */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          {tentCategories.map((tent) => (
+          {roomCategories.map((room) => (
             <div
-              key={tent.id}
-              className="group overflow-hidden rounded-2xl border border-[#C99A5B]/20 bg-white shadow-[0_14px_40px_rgba(36,28,23,0.06)] flex flex-col justify-between transition-all duration-300 hover:border-[#C99A5B]/55"
+              key={room.id}
+              className="group overflow-hidden rounded-2xl border border-[#B88642]/20 bg-white shadow-[0_14px_40px_rgba(36,28,23,0.06)] flex flex-col justify-between transition-all duration-300 hover:border-[#B88642]/55"
             >
               <div>
-                <div className="relative h-[270px] sm:h-[320px] overflow-hidden bg-[#241C17]">
+                <div className="relative h-[260px] sm:h-[300px] overflow-hidden bg-[#1E2B22]">
                   <img
-                    src={tent.image}
-                    alt={tent.title}
+                    src={room.image}
+                    alt={room.title}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/10" />
 
                   <div className="absolute top-4 left-4 flex flex-wrap gap-2">
-                    <span className="rounded-full bg-white/95 px-3.5 py-1 font-sans text-[9.5px] font-semibold uppercase tracking-[0.16em] text-[#241C17] shadow-sm">
-                      {tent.badge}
+                    <span className="rounded-full bg-white/95 px-3.5 py-1 font-sans text-[9.5px] font-semibold uppercase tracking-[0.16em] text-[#1E2B22] shadow-sm">
+                      {room.badge}
                     </span>
-                    <span className="rounded-full bg-[#C99A5B] px-3.5 py-1 font-sans text-[9.5px] font-semibold uppercase tracking-[0.16em] text-white shadow-sm">
-                      {tent.pill}
+                    <span className="rounded-full bg-[#B88642] px-3.5 py-1 font-sans text-[9.5px] font-semibold uppercase tracking-[0.16em] text-white shadow-sm">
+                      {room.pill}
                     </span>
                   </div>
                 </div>
 
                 <div className="p-6 sm:p-8">
-                  <h3 className="font-serif text-[28px] sm:text-[31px] font-normal leading-tight text-[#241C17]">
-                    {tent.title}
+                  <h3 className="font-serif text-[26px] sm:text-[29px] font-normal leading-tight text-[#1E2B22]">
+                    {room.title}
                   </h3>
                   <p className="mt-2.5 font-sans text-[13px] font-light leading-[1.75] text-[#666]">
-                    {tent.description}
+                    {room.description}
                   </p>
 
-                  <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-3 border-t border-[#241C17]/10 pt-5">
-                    {tent.amenities.map((amenity) => {
+                  <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-3 border-t border-[#1E2B22]/10 pt-5">
+                    {room.amenities.map((amenity) => {
                       const Icon = amenity.icon;
                       return (
                         <div key={amenity.label} className="flex items-center gap-2.5">
-                          <Icon size={15} className="shrink-0 text-[#C99A5B]" />
+                          <Icon size={15} className="shrink-0 text-[#B88642]" />
                           <span className="font-sans text-[11.5px] text-[#4A4038]">
                             {amenity.label}
                           </span>
@@ -145,13 +173,13 @@ export function RoomsSection() {
               <div className="px-6 pb-6 sm:px-8 sm:pb-8">
                 <a
                   href={getWhatsAppUrl(
-                    `Hello ${RESORT.name}, I would like to book the ${tent.title} at Sam Sand Dunes, Jaisalmer.`
+                    `Hello ${RESORT.name}, I would like to book the ${room.title} at your Farmstay.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#241C17] hover:bg-[#C99A5B] text-white py-3.5 font-sans text-[10.5px] font-semibold uppercase tracking-[0.2em] transition-colors"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1E2B22] hover:bg-[#B88642] text-white py-3.5 font-sans text-[10.5px] font-semibold uppercase tracking-[0.2em] transition-colors"
                 >
-                  <span>Book {tent.id === 'luxury-mini-fridge' ? 'Luxury Mini-Fridge Tent' : 'Classic AC Tent'}</span>
+                  <span>Enquire for This Room</span>
                   <ArrowUpRight size={14} />
                 </a>
               </div>
@@ -160,15 +188,15 @@ export function RoomsSection() {
         </div>
 
         {/* Included with Every Stay Strip */}
-        <div className="mt-8 rounded-2xl border border-[#C99A5B]/25 bg-white px-6 py-5 shadow-sm">
+        <div className="mt-8 rounded-2xl border border-[#B88642]/25 bg-white px-6 py-5 shadow-sm">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-            <span className="font-sans text-[10px] font-bold uppercase tracking-[0.22em] text-[#C99A5B]">
-              INCLUDED WITH EVERY TENT STAY:
+            <span className="font-sans text-[10px] font-bold uppercase tracking-[0.22em] text-[#B88642]">
+              INCLUDED WITH EVERY ROOM STAY:
             </span>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 flex-1">
               {stayInclusions.map((inc) => (
-                <div key={inc} className="flex items-center gap-2 font-sans text-[11.5px] text-[#241C17]">
-                  <CheckCircle2 size={14} className="shrink-0 text-[#C99A5B]" />
+                <div key={inc} className="flex items-center gap-2 font-sans text-[11.5px] text-[#1E2B22]">
+                  <CheckCircle2 size={14} className="shrink-0 text-[#B88642]" />
                   <span>{inc}</span>
                 </div>
               ))}

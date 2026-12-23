@@ -7,10 +7,9 @@ import { RESORT, getWhatsAppUrl } from '../../config/resort';
 
 const navLinks = [
   { name: 'ABOUT', href: '#about', hash: '#about' },
-  { name: 'SWISS TENTS', href: '#stay', hash: '#stay' },
-  { name: 'BOOK ON', href: '#book-on', hash: '#book-on' },
-  { name: 'ENTERTAINMENT', href: '#entertainment', hash: '#entertainment' },
-  { name: 'SAFARI', href: '#experiences', hash: '#experiences' },
+  { name: 'ROOMS', href: '#stay', hash: '#stay' },
+  { name: 'VERANDA', href: '#veranda', hash: '#veranda' },
+  { name: 'AMENITIES', href: '#experiences', hash: '#experiences' },
   { name: 'GALLERY', href: '#gallery', hash: '#gallery' },
   { name: 'CONTACT', href: '#contact', hash: '#contact' },
 ];
@@ -46,7 +45,7 @@ export function Header() {
   }, [mobileMenuOpen]);
 
   const whatsappLink = getWhatsAppUrl(
-    `Hello ${RESORT.name}, I would like to reserve an AC Swiss Tent at Sam Sand Dunes, Jaisalmer.`
+    `Hello ${RESORT.name}, I would like to enquire about booking a room at your Farmstay.`
   );
 
   const mobileDrawer = (
@@ -83,9 +82,9 @@ export function Header() {
           min-w-[275px]
           overflow-hidden
           bg-[#FBFAF7]
-          text-[#33251C]
+          text-[#1E2B22]
           border-l
-          border-[#C99A5B]/25
+          border-[#B88642]/25
           shadow-[-20px_0_55px_rgba(36,28,23,0.20)]
           transition-transform
           duration-500
@@ -112,7 +111,7 @@ export function Header() {
               top-[180px]
               w-[118px]
               h-[118px]
-              text-[#C99A5B]
+              text-[#B88642]
               opacity-[0.045]
             "
             fill="none"
@@ -144,7 +143,7 @@ export function Header() {
               bottom-[55px]
               w-[88px]
               h-[88px]
-              text-[#A95F3D]
+              text-[#3B5943]
               opacity-[0.025]
             "
             fill="none"
@@ -161,8 +160,8 @@ export function Header() {
           </svg>
 
           {/* Fine vertical ornamental lines */}
-          <div className="absolute left-5 top-6 bottom-6 w-px bg-[#C99A5B]/[0.035]" />
-          <div className="absolute right-5 top-6 bottom-6 w-px bg-[#C99A5B]/[0.025]" />
+          <div className="absolute left-5 top-6 bottom-6 w-px bg-[#B88642]/[0.035]" />
+          <div className="absolute right-5 top-6 bottom-6 w-px bg-[#B88642]/[0.025]" />
         </div>
 
         {/* ===================================================
@@ -173,7 +172,7 @@ export function Header() {
           {/* =================================================
               HEADER
           ================================================== */}
-          <div className="flex items-start justify-between pb-5 border-b border-[#33251C]/10">
+          <div className="flex items-start justify-between pb-5 border-b border-[#1E2B22]/10">
 
             <div>
               <Link to="/" onClick={() => setMobileMenuOpen(false)}>
@@ -193,11 +192,11 @@ export function Header() {
                 h-9
                 shrink-0
                 border
-                border-[#33251C]/15
+                border-[#1E2B22]/15
                 rounded-full
-                text-[#33251C]
-                hover:text-[#C99A5B]
-                hover:border-[#C99A5B]
+                text-[#1E2B22]
+                hover:text-[#B88642]
+                hover:border-[#B88642]
                 transition-all
                 duration-300
               "
@@ -214,9 +213,9 @@ export function Header() {
 
             {/* SECTION LABEL */}
             <div className="flex items-center gap-3 mb-2">
-              <span className="w-6 h-px bg-[#C99A5B]" />
+              <span className="w-6 h-px bg-[#B88642]" />
 
-              <span className="font-sans text-[7px] tracking-[0.3em] uppercase text-[#C99A5B]">
+              <span className="font-sans text-[7px] tracking-[0.3em] uppercase text-[#B88642]">
                 {RESORT.name.toUpperCase()}
               </span>
             </div>
@@ -236,7 +235,7 @@ export function Header() {
                     items-center
                     min-h-[40px]
                     border-b
-                    border-[#33251C]/[0.065]
+                    border-[#1E2B22]/[0.065]
                   "
                 >
                   <span
@@ -247,8 +246,8 @@ export function Header() {
                       leading-none
                       tracking-[0.035em]
                       font-normal
-                      text-[#33251C]
-                      group-hover:text-[#A95F3D]
+                      text-[#1E2B22]
+                      group-hover:text-[#3B5943]
                       group-hover:translate-x-1
                       transition-all
                       duration-300
@@ -264,7 +263,7 @@ export function Header() {
                       ml-auto
                       opacity-0
                       -translate-x-1
-                      text-[#C99A5B]
+                      text-[#B88642]
                       group-hover:opacity-100
                       group-hover:translate-x-0
                       transition-all
@@ -279,7 +278,7 @@ export function Header() {
                       bottom-[-1px]
                       h-px
                       w-0
-                      bg-[#C99A5B]
+                      bg-[#B88642]
                       group-hover:w-8
                       transition-all
                       duration-300
@@ -295,12 +294,12 @@ export function Header() {
               RESERVATION
               NOT PUSHED TO THE VERY BOTTOM
           ================================================== */}
-          <div className="mt-9 sm:mt-10 pt-5 border-t border-[#33251C]/10">
+          <div className="mt-9 sm:mt-10 pt-5 border-t border-[#1E2B22]/10">
 
             <div className="flex items-end justify-between mb-3">
 
               <div>
-                <span className="block font-sans text-[7px] tracking-[0.27em] uppercase text-[#C99A5B] mb-2">
+                <span className="block font-sans text-[7px] tracking-[0.27em] uppercase text-[#B88642] mb-2">
                   RESERVATIONS & ENQUIRY
                 </span>
 
@@ -311,8 +310,8 @@ export function Header() {
                     text-[12px]
                     sm:text-[13px]
                     tracking-[0.02em]
-                    text-[#33251C]
-                    hover:text-[#A95F3D]
+                    text-[#1E2B22]
+                    hover:text-[#3B5943]
                     transition-colors
                   "
                 >
@@ -321,7 +320,7 @@ export function Header() {
               </div>
 
               <span className="font-serif text-[10px] italic text-[#8A6A4A]">
-                VSR
+                JR
               </span>
             </div>
 
@@ -337,9 +336,9 @@ export function Header() {
                 justify-center
                 gap-2
                 w-full
-                bg-[#33251C]
+                bg-[#1E2B22]
                 text-[#FBFAF7]
-                hover:bg-[#C99A5B]
+                hover:bg-[#B88642]
                 py-3
                 text-[8px]
                 font-sans
@@ -357,9 +356,9 @@ export function Header() {
 
             {/* BOTTOM ORNAMENT */}
             <div className="flex items-center justify-center gap-2 mt-4 pb-1">
-              <span className="w-7 h-px bg-[#C99A5B]/25" />
-              <span className="w-1 h-1 rounded-full bg-[#C99A5B]/55" />
-              <span className="w-7 h-px bg-[#C99A5B]/25" />
+              <span className="w-7 h-px bg-[#B88642]/25" />
+              <span className="w-1 h-1 rounded-full bg-[#B88642]/55" />
+              <span className="w-7 h-px bg-[#B88642]/25" />
             </div>
 
           </div>
@@ -376,7 +375,7 @@ export function Header() {
       <header
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
           showSolidHeader
-            ? 'bg-white/95 backdrop-blur-md py-3 sm:py-4 shadow-[0_4px_20px_rgba(36,28,23,0.06)] border-b border-[#33251C]/10 text-[#241C17]'
+            ? 'bg-white/95 backdrop-blur-md py-3 sm:py-4 shadow-[0_4px_20px_rgba(36,28,23,0.06)] border-b border-[#1E2B22]/10 text-[#1E2B22]'
             : 'bg-transparent pt-4 pb-3 sm:pt-6 sm:pb-4 text-white'
         }`}
       >
@@ -395,7 +394,7 @@ export function Header() {
                 href={link.href}
                 className={`relative group font-sans text-[11px] tracking-[0.25em] uppercase font-medium transition-colors duration-300 ${
                   showSolidHeader
-                    ? 'text-[#33251C] hover:text-[#C99A5B]'
+                    ? 'text-[#1E2B22] hover:text-[#B88642]'
                     : 'text-white/90 hover:text-white'
                 }`}
               >
@@ -403,7 +402,7 @@ export function Header() {
 
                 <span
                   className={`absolute -bottom-1.5 left-0 w-0 h-px group-hover:w-full transition-all duration-300 ${
-                    showSolidHeader ? 'bg-[#C99A5B]' : 'bg-white'
+                    showSolidHeader ? 'bg-[#B88642]' : 'bg-white'
                   }`}
                 />
               </a>
@@ -419,8 +418,8 @@ export function Header() {
               rel="noopener noreferrer"
               className="hidden sm:inline-block"
             >
-              <button className="bg-[#C99A5B] hover:bg-[#A95F3D] text-white text-[10px] sm:text-[11px] font-sans font-medium tracking-[0.2em] uppercase px-5 sm:px-6 py-2.5 rounded-[2px] transition-all duration-300">
-                BOOK YOUR TENT
+              <button className="bg-[#B88642] hover:bg-[#3B5943] text-white text-[10px] sm:text-[11px] font-sans font-medium tracking-[0.2em] uppercase px-5 sm:px-6 py-2.5 rounded-[2px] transition-all duration-300">
+                BOOK YOUR STAY
               </button>
             </a>
 
@@ -430,8 +429,8 @@ export function Header() {
               aria-label="Open menu"
               className={`lg:hidden flex items-center gap-2 py-1.5 transition-colors ${
                 showSolidHeader
-                  ? 'text-[#33251C] hover:text-[#C99A5B]'
-                  : 'text-white hover:text-[#C99A5B]'
+                  ? 'text-[#1E2B22] hover:text-[#B88642]'
+                  : 'text-white hover:text-[#B88642]'
               }`}
             >
               <Menu size={27} strokeWidth={1.5} />
